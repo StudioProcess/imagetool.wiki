@@ -4,8 +4,23 @@
   * [Success Responses](#success-responses)
   * [Error Responses](#success-responses)
 * [Authentication](#authentication)
+  * [`POST /login`](#post-login-login-a-user)
+  * [`POST /logout`](#get-logout-logout-the-user)
 * [Admin](#admin)
+  * `POST /admin/user`
+  * `PATCH /admin/user`
+  * `DELETE /admin/user`
+  * `GET /admin/user_list`
+  * `GET /admin/user_stats`
 * [User Sessions](#user-session)
+  * `GET /session/userdata`
+  * `GET /session/reset`
+  * `POST /session/images`
+  * `GET /session/images`
+  * `DELETE /session/images`
+  * `POST /session/cover`
+  * `GET /session/cover`
+  * `GET /session/archive`
 
 # General
 
@@ -43,7 +58,7 @@
     * `brands`
     * `theme_color`
 
-##### `GET /logout` **Logout the user**
+##### `GET /logout` Logout the user
 * Parameters
   * _none_
 * Response (200)
