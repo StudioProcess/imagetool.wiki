@@ -1,3 +1,12 @@
+# Overview
+* [General](#general)
+  * [Authenticating Requests](#authenticating-requests)
+  * [Success Responses](#success-responses)
+  * [Error Responses](#success-responses)
+* [Authentication](#authentication)
+* [Admin](#admin)
+* [User Sessions](#user-session)
+
 # General
 
 ##### Authenticating requests
@@ -69,3 +78,4 @@
 `GET /session/cover`
 
 `GET /session/archive`
+
