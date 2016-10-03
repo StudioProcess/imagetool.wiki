@@ -1,8 +1,22 @@
 # Authentication
 
-`POST /login`
+##### `POST /login` Login a user
+* Parameters (Body)
+  * `email`
+  * `password`
+* Response (200)
+  * `data`
+    * `id`
+    * `name`
+    * `email`
+    * `brands`
+    * `theme_color`
 
-`GET /logout`
+##### `GET /logout` **Logout the user**
+* Parameters
+  * _none_
+* Response (200)
+  * _empty_
 
 # Admin
 
