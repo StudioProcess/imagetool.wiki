@@ -15,6 +15,7 @@
 * [User Sessions](#user-session)
   * `GET /session/userdata`
   * `GET /session/reset`
+  * `GET /session/refresh`
   * `POST /session/images`
   * `GET /session/images`
   * `DELETE /session/images`
@@ -81,6 +82,8 @@
 `GET /session/userdata`
 
 `GET /session/reset`
+
+`GET /session/refresh`
 
 `POST /session/images`
 
